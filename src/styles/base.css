@@ -1,0 +1,41 @@
+:root {
+  /* The SIMS colours: forest green, gold and ivory. */
+  --green-950: #082415; --green-800: #0f3d24; --green-700: #165231; --green-600: #1e6a41;
+  --gold: #d2ac58; --gold-soft: #e6c87e; --gold-pale: #f0dc9e; --gold-deep: #7a5a17;
+  --ivory: #faf8f3; --cream: #f3ecdd; --line: #dcd0b4; --ink: #14251c; --soft: #44564a; --white: #fff;
+  --serif: var(--font-serif), "Times New Roman", serif; --sans: var(--font-sans), "Segoe UI", system-ui, sans-serif;
+  --pad: clamp(1.15rem, 4vw, 3.5rem); --section: clamp(4rem, 8vw, 7.5rem); --ease: cubic-bezier(0.22, 0.7, 0.25, 1); --bar: 84px; --strip: 42px; --head: var(--green-800);
+}
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--bar) + 24px); -webkit-text-size-adjust: 100%; }
+body { font-family: var(--sans); font-size: 1.1875rem; line-height: 1.6; color: var(--ink); background: var(--ivory); -webkit-font-smoothing: antialiased; }
+main { overflow-x: clip; } main:focus { outline: none; }
+img, svg { display: block; max-width: 100%; } img { height: auto; background-size: cover; background-position: center; }
+ul, ol { list-style: none; padding: 0; } a { color: inherit; text-decoration: none; } address { font-style: normal; }
+button, input, select, textarea { font: inherit; color: inherit; } button { background: none; border: 0; padding: 0; cursor: pointer; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.08; letter-spacing: -0.015em; color: var(--head); text-wrap: balance; font-optical-sizing: auto; }
+h2 { font-size: clamp(2.15rem, 4vw, 3.6rem); } h3 { font-size: clamp(1.4rem, 1.9vw, 1.7rem); line-height: 1.18; letter-spacing: -0.008em; }
+p { text-wrap: pretty; }
+::selection { background: var(--gold); color: var(--green-950); }
+:focus-visible { outline: 3px solid var(--gold-deep); outline-offset: 3px; border-radius: 3px; } .green :focus-visible, .hero :focus-visible, .foot :focus-visible, .strip :focus-visible, .banner :focus-visible, .drawer :focus-visible { outline-color: var(--gold-pale); }
+.wrap { width: 100%; max-width: 1380px; margin-inline: auto; padding-inline: var(--pad); }
+.section { position: relative; padding-block: var(--section); }
+.cream { background: var(--cream); --line: #d3c39d; }
+.green { --head: #fff; --soft: #d3ddd4; --line: rgb(210 172 88 / 0.4); color: #e6ebe3; background: var(--green-800); }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem; }
+.lead { font-size: clamp(1.2rem, 1.45vw, 1.35rem); line-height: 1.5; color: var(--soft); max-width: 54ch; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: fixed; left: 1rem; top: -5rem; z-index: 200; background: var(--gold); color: var(--green-950); padding: 0.7rem 1.1rem; border-radius: 3px; font-weight: 700; } .skip:focus { top: 1rem; }
+.rule { display: block; width: 84px; height: 3px; margin: 1.15rem 0 0; background: var(--gold); transform-origin: 0 50%; }
+
+/* Quiet movement only: fades, a short rise, and a rule that draws itself. All of it stops for visitors who prefer less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .page { animation: fade 0.6s ease both; }
+  [data-js] [data-reveal=""], [data-js] [data-reveal="heading"], [data-js] [data-reveal="photo"] { opacity: 0; transform: translateY(18px); transition: opacity 0.9s ease var(--d, 0ms), transform 1s var(--ease) var(--d, 0ms); }
+  [data-js] [data-reveal][data-in] { opacity: 1; transform: none; }
+  [data-js] [data-reveal="heading"] .rule { transform: scaleX(0); transition: transform 1.1s var(--ease) 0.35s; } [data-js] [data-reveal="heading"][data-in] .rule { transform: none; }
+  [data-js] [data-reveal="photo"] img { transform: scale(1.05); transition: transform 1.8s var(--ease) var(--d, 0ms); } [data-js] [data-reveal="photo"][data-in] img { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@keyframes fade { from { opacity: 0; } } @keyframes rise { from { opacity: 0; transform: translateY(18px); } } @keyframes line-up { from { transform: translateY(105%); } } @keyframes drift { from { transform: scale(1.07); } to { transform: none; } }

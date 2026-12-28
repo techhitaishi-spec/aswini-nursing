@@ -1,0 +1,882 @@
+{
+ "lamp/lady-with-the-lamp": {
+  "w": 853,
+  "h": 1280,
+  "widths": [
+   480,
+   853
+  ],
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZAC7AB9TUdcAN64HrqOdsAD+26SYlqcJpoPcIzERWR4Wz/6oFX2vVe0fsSzphkciN0WFeJrzLgdClTZtHqvamIpkV9iYsbmJt55yIyUy9Oln7WE2qzATMMVB2Ur0fA/8/FVrlyOkocyfXN+w9Fw2uSbM1vizKE2AAA=="
+ },
+ "lamp/ceremony-lawn": {
+  "w": 1280,
+  "h": 853,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwAgCdASoQAAsAA4BaJbACdAYulzGZ+yfyAAD+zDC52MLUrjzgVLJI7D9k243gh1mmZv0GDP+TwoXACcs+0YpvMZ51H4HY1PII2fBvJzSlJLpNfUHnTrV4cQAAAA=="
+ },
+ "lamp/ceremony-dance": {
+  "w": 2000,
+  "h": 1142,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAkAA4BaJQBOgBcVvAN3gAD+BWolGq0PF3WohetaRFDRzdsAUggA09qZHIb+w2MoDU4e9OKss0UBC9Qk9JOoN0HOhAAA"
+ },
+ "lamp/ceremony-sarees": {
+  "w": 2000,
+  "h": 1064,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAkAA4BaJbACdH8AD+vUAlAAAP5Ab7jGpdGWa1AlQX9A5ZzNTOIyT3jL05dwa11yPWbME7bCbLSbkQdgz2lCXcjXahWeJ4I87c++x69IPLKZlmodYAAA"
+ },
+ "learning/in-whites": {
+  "w": 1944,
+  "h": 716,
+  "widths": [
+   480,
+   960,
+   1440,
+   1944
+  ],
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAYAA4BaJZwAD4/QXhATRTgA/mwMIs35+DbqO4rKYbjE7MI7fuMu0UbK3UZxtULSdeH2mLzmhwfklyQwKxqK2+HAAA=="
+ },
+ "learning/midwifery-demo": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAsAA4BaJZQCw7C9WASUbKAA+504n3TZqKn6k+v6QzwgwkdaLXEsJHPilglxTqR0pOGT6Y5RTetSFOHsx34thHwt15jh1v3McAAA"
+ },
+ "learning/midwifery-models": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAsAA4BaJYgCdH8AEqVDT6bgwAD+7QlvcK6WvtBWBSNpPBvzeZmsIX0qv+QnFiDEh+et/kyp7k26qumSnB2xfbLzI/AaP2qg8QAA"
+ },
+ "learning/class-from-the-back": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAsAA4BaJZwAAugi/y5tnOAA+Mf+48zHb7cTX8UgIJPrYzL9wJnyVENfNKtEW/zIb+cYup1UQlYeEKBzDcECz1D7pLp6Kx/mjF/ogAA="
+ },
+ "learning/class-in-session": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoQAAsAA4BaJZQAL4ALl8vvxAAA/Ggj1hJ/Y5YBRgCRthST6HBCgiCL3oUH+3UjHNUx/hgd6oJ0yT6kFpwLzlpPZYPzRP1Qe0x2JBycra4nOPkpYAAAAA=="
+ },
+ "learning/classroom-rows": {
+  "w": 1280,
+  "h": 960,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQAgCdASoQAAwAA4BaJYwC7AYwn2v0dOkB8rgA/sW3IrqWpVe4cCOD5B4MMi1RATpJbtkSNLAjm8AGF9IP/w26VyaMTUyiSca52LruC4Yw7hSH+PWJami0q5wL0jBg1MS17e6BYAA="
+ },
+ "learning/seminar": {
+  "w": 856,
+  "h": 591,
+  "widths": [
+   480,
+   856
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAsAA4BaJQBOgB4DLIKJUAAA/o1HNxZ54rjSkc1+D4Dm7o4rX3SzHMP+4gNuikeYEV5XPrXmZsPiiKjQwjwpM1a9C2LMPy4AAA=="
+ },
+ "learning/library-table": {
+  "w": 719,
+  "h": 502,
+  "widths": [
+   480,
+   719
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoQAAsAA4BaJYwCdAYv1qvXNvMIAP4naaMp2zZ4k/Wc/LQ9fymcbxNqZtoX42v24He/7RwgDO9RtGPOxyBX7HVu/PVOJ/Q6zgzWjXC8yXCa+O8M0NMAnxpsjGj+kPAA"
+ },
+ "learning/computer-class": {
+  "w": 718,
+  "h": 533,
+  "widths": [
+   480,
+   718
+  ],
+  "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQAgCdASoQAAwAA4BaJQAB8YISDxfDtoigAPjl6DZc1lk+DvpKDzEdd/IqMgbERjG6D7erhdiHbOT/zuRbwfVJqqHFPKaTDVdIc5mnGsfgDFvCtwwFx9hxznZpIJAHqY/RIFj7fLAP0M8oVgAAAA=="
+ },
+ "campus/college-building": {
+  "w": 1944,
+  "h": 716,
+  "widths": [
+   480,
+   960,
+   1440,
+   1944
+  ],
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAYAA4BaJZwAAqFaDEjqAAD+6zZgr1chPrkKSCIB7unyCDr0MeMZiBNhtdvfbYo3S1qcJTNkZp0BwgfAAA=="
+ },
+ "campus/library": {
+  "w": 2000,
+  "h": 1097,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAkAA4BaJZQC7AEQUMcc3DopoAD+1ybSQcFQxDAIb9yU5SZGDvfbcNByTuo/1M0nZY61ep3lTKQFtGsEBKNAAAA="
+ },
+ "campus/library-shelves": {
+  "w": 2000,
+  "h": 1099,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAkAA4BaJQBOgCFrhDNW1ADb2aJ958xVvn3blCTTN5NQQiy16esxOnutuD5PWeH3s0N4A1FPCOnwNBUgKOAA"
+ },
+ "campus/computer-lab": {
+  "w": 2000,
+  "h": 1098,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAkAA4BaJQBOgCHiE20jyAD+1CELhsrUhYBgT0BVg6x6ta2lTYe1p6yWxbgdD5qwLXC1rKuipcbFIcurqJMZWgAAAA=="
+ },
+ "campus/nursing-lab": {
+  "w": 2000,
+  "h": 1125,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAkAA4BaJaAC7AEQ/T/y89iAAP1Tw6PmRvTMKeGmKgD2AnHtqukM9Qd3p3ELxLMKlo0EueDMSSohbtSX/CFw7ImoAA=="
+ },
+ "campus/community-lab": {
+  "w": 2000,
+  "h": 1125,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAkAA4BaJQBYdsW+3298AAD2asovCSLnl3+d8IV/F1ltvZKbYz9xvoYIAtB+TdtRML+gaGgIT44yzvLH8uAA"
+ },
+ "campus/classroom": {
+  "w": 2000,
+  "h": 1111,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAQCdASoQAAkAA4BaJYwAApCwRPoAAP37SnP3SOjzFr5B6jf8O2XmfGN7WGkpNd1auXxSdTRNKUgUtYJoFYDjW0E4gAAA"
+ },
+ "campus/classroom-desks": {
+  "w": 2000,
+  "h": 1168,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAkAA4BaJZwAAvqpcr7zUkAA/tPbdXBYv2J/EBDYZo/pQAW2jWkme1ftsN0qcEHAQCLalABdvVIcAAA="
+ },
+ "campus/conference-hall": {
+  "w": 2000,
+  "h": 1125,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAkAA4BaJQBOgCHZZwRyQAD+xuM2RjOYfEEBTzYlOdvLcAFpCbhOq/agPhhtX6AKpkb68e/iJfhIL3ZVAAAA"
+ },
+ "campus/hall-seating": {
+  "w": 2000,
+  "h": 1125,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoQAAkAA4BaJQBOgB6vm0XgYgAA/KZaeavEGcM+WLLuOb4atYwOhTjcfquOz+4lrVm6GtYDPPs1Rw+PF8UDaRNoAAA="
+ },
+ "campus/hall-stage": {
+  "w": 2000,
+  "h": 1125,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAkAA4BaJYwCdAEQLm9/yiAA/t+KZ0PeBphgzutnHpe4DQYtUJS37YMtoQy/xf0nyUhSQWvOwrNKuYAAAA=="
+ },
+ "campus/hostel": {
+  "w": 718,
+  "h": 519,
+  "widths": [
+   480,
+   718
+  ],
+  "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABwAgCdASoQAAwAA4BaJbACdAYrJzBRYibNJu8AAP6bbRi7jtMkzlYrkF7wn1TrpzZ/dHPaH7OIicD06T7VBwKTf3yZt7h1Hia+3S5v6EjsGIiTlekyx+Ir1fHfhUS3UroDMu3+dFH6X6QUO/ae9Fz16+e+NZED64GEAAAA"
+ },
+ "campus/canteen": {
+  "w": 720,
+  "h": 576,
+  "widths": [
+   480,
+   720
+  ],
+  "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQAgCdASoQAA0AA4BaJbACdAYr7zo7q9oAAP4zHfuemrjg4bizvCo78HMFBy+QTudqf9/03ZVzwt2CdR3gUCDGuBueVzDP1mivkymWHqJ7uBJqeii8MMPF78Llm9KHfrqT65+DT56H0HybHpfIBBuryepJsEirvfrWVicKaW66AAAA"
+ },
+ "community/health-programme": {
+  "w": 2000,
+  "h": 900,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoQAAcAA4BaJQBOkBLi+QPskATJYAD4LZE1CN+LU3a50wO/jMeXEDuGbL9PyX+G6jORcgtDA2RUSh5y8bnIxgqCV7eenTC2JHEAAA=="
+ },
+ "community/health-programme-team": {
+  "w": 2000,
+  "h": 900,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAcAA4BaJQBOgB7GUz/0iAAA/Mw5d2pIEGqbakEwqYscVeAH4fX19b/nz8T5GKcg274jbKFhBQshc9HlOmX2+2zMrT+AAAA="
+ },
+ "community/school-health": {
+  "w": 1599,
+  "h": 899,
+  "widths": [
+   480,
+   960,
+   1440,
+   1599
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoQAAkAA4BaJZQAArL9ri2/+AD5BZyLKn5ZTZT45JetYjE0+qDn146kpTBLG2tyDpSFzo197g1ZzIzaTjYb/v+i7W0qm9kPtYAAAA=="
+ },
+ "community/school-children": {
+  "w": 900,
+  "h": 2000,
+  "widths": [
+   480,
+   900
+  ],
+  "blur": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAAAQBQCdASoQACQAPu1cqE2ppKOiNVgIATAdiWMAtOndFYWddr41xqkvc6MXr987dHaAAPzXB36FLDXLIDDCCDkz8DFVOr5F1gnnD96mgVdgT+qAI+HkTe9WAWM+a7bD7MFqoNh0foRIsh8xW1oLcW20cZm7uSxO2Y2tGQvNpkdZjOW3+2fvvU/FUmFD1v3bhzFP76Lz39oWcgC78wpKAXeFA0fDmNuUZngHfoinusiJXuxvmGKP7CPvkLuUo5i5243Hck7axMEjoUYfNtfYMhqcAAA="
+ },
+ "community/breastfeeding-week": {
+  "w": 1280,
+  "h": 960,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABwAgCdASoQAAwAA4BaJZQC7BHABXA97xgBE64AAPqTpez2NCZeRkkI4hpPId0RhHycibwmtKRiALvh1j52hskxW9W+n/v5I69pZhAD8UkNTMI+EoxwAA=="
+ },
+ "community/yoga-day": {
+  "w": 1024,
+  "h": 461,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAcAA4BaJbACdAYr77986+CEAPwto80u+c+1PqYctVK9WdYxpa4h6rMwrLwtDuGpBfQGO73uvmH0cRkICeCoxZgrqcOSf/KztVwkAAA="
+ },
+ "community/tb-day": {
+  "w": 1024,
+  "h": 460,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAcAA4BaJbACdADwh/kzUOAA/k7MwEHPRVur6aHro2pQuSkPtaoHwTM69d093N6/iN+pf+Zu+CjSQzSil20qJe+d5MYCD/3jqeajUrlf3DDZNhqpPtwAAAA="
+ },
+ "community/heart-day-hall": {
+  "w": 1024,
+  "h": 459,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAcAA4BaJZACdAEPdjTGRvvAAPsjiT8x8cUjstIr/ph6EiKEbMnYkKdwUPXhwx58upcVaXeR6xf91em6op3CzX9aBFRo4AG2/CwURLpsqbf6B4zwAA=="
+ },
+ "community/heart-day-audience": {
+  "w": 1024,
+  "h": 456,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoQAAcAA4BaJYgCdG1/AkAfvP0uAAD8CK6K+Pz8TClZvVsxYOaVFE9YXRsK3zFDW57NcLMuM8W18Lz05/U59t6YWGFCRJVtAUi9cdu+VjAAAA=="
+ },
+ "community/heart-day-model": {
+  "w": 472,
+  "h": 1024,
+  "widths": [
+   472
+  ],
+  "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADQBACdASoQACMAPu1kqk4ppaQiKqwBMB2JQBdgtQBqfxmcYXNT6DzCeYWQgqF2AAD81u75l9V7DLyp7LBMJzN+j14c4CU53qEIB6/6SHsux3gwffp4Bl+R3zxM++nIPsCykC03RHekHsu8S7+W3vVspLsH6db83HB0hfMRtcUQ88oVGiLeMclE2GOHpwjD95C3eDQiwxpIVdrhW7mRlE7Ta8UEsfFxvWZFerkBw7D+uVbB8d7szk4FUwAAAA=="
+ },
+ "community/nutrition-dishes": {
+  "w": 1024,
+  "h": 462,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQAgCdASoQAAcAA4BaJbACdAYsjuVO9IbKKeAA/tz/NhjyL1vdSOPV23ZGIXvlRETd7IpqkGQL0dxCKopF0dcR+wsB8EyFQ+4qwMVx4wYjjyBCSvHmIkK+smhVcZlRXG5JXTFfcAA="
+ },
+ "community/nutrition-week": {
+  "w": 1024,
+  "h": 462,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAQCdASoQAAcAA4BaJQAAVYvLA3jSAP7uNalMoUG6KGMF159ov3Heo1qbCapGt7LCHNyOz7V/Az43/EaPt6kK9d1qt/t5Eog+psBNhUAAAA=="
+ },
+ "community/nutrition-stall": {
+  "w": 1280,
+  "h": 576,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAcAA4BaJZgCdAEPUwhXUMkAAN5hczar0PMccsGjPPVV2SWUyzSY5kl3HsYJ9DYmkdM/Nw4bMlTXfj6DkLTcARjBlB+etGp1AAAA"
+ },
+ "community/nutrition-opening": {
+  "w": 1280,
+  "h": 576,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAcAA4BaJZgCdAEXX3sJckwAzJw2xNi8nczRq8MHybkICZQ8QzW5NA/oJWX4WSFchpZuWj1QYnVRy0oWvRyocS5r1Y09mIOpwAAA"
+ },
+ "community/tb-poster": {
+  "w": 462,
+  "h": 1024,
+  "widths": [
+   462
+  ],
+  "blur": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAADQBACdASoQACMAPt1cpU2opSOiNUgBEBuJaACo9Czk6jJNxuU6yIReidM8Zp1iwAD+VdRQkTbaPzv21brP5i2N0WrJAeN2Uil/pOdZXAm0pAO2atft0tmkn8wJL2+3QhVS76qOxMwehrKzGw0qsF2oM3ax4evArbEhgrq1uZsIMv1u+qVkUMF9BNAEZencs7eOTajH5gAMoF48XsIbKjoMRjkXPniD/yCrukEFgeBypzxJQvn9pOt0cv5AKgAA"
+ },
+ "community/arogya-table": {
+  "w": 768,
+  "h": 1024,
+  "widths": [
+   480,
+   768
+  ],
+  "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdMoBuug1NVuZEfyM8mLfhMADgGovjxOjCnnmdgumBL3u8Lcz8KfEKf29xmHyqzrgp8JGTNsZJMf3hDe1G06seOd7eMA50X9dxVcFkOq3mnHxLgM/K4xGeSoDi/673pMlG59OJKXwbKdAAAA=="
+ },
+ "community/arogya-team": {
+  "w": 1024,
+  "h": 461,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAcAA4BaJQBdgBbwQ99OAADieEnCXvqD2F8Pd9R20W9J6MnWlX8S0qtR7/tnQMWu5MPZRXdFIuI13MlI9Y+OqH9Ngab1BpfwikoAAAA="
+ },
+ "community/arogya-camp": {
+  "w": 1024,
+  "h": 767,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABQAgCdASoQAAwAA4BaJbACdH8AF/5lsFZdiAAA/gnGm+TpBjFCOmw/u8R18U/r/dqAz/WWQr2GA570xZVkQgF57kuzK47DtvNM0qyZlPuFD97GxCjFJOevcOr5Q1UnJ4jvCkYMW5D/B500Tm/yAAAA"
+ },
+ "community/organ-donation": {
+  "w": 1024,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAwAA4BaJQBOgCK1bN4Yqx1AAP5k37yIaW7u8WGSdvjd1ckWGZ2lLqbUNzrarhP/t87+ZFKbohfJdlgoJSrUFIy0AZDE9cyr5DRe0PD0TfrAwAxmcbkSAAA="
+ },
+ "community/organ-rally": {
+  "w": 1024,
+  "h": 460,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAcAA4BaJaACdAEWUFhnoaAAyhkLytsuE3elVCBMDRxPlGUyBfwr+BakgubfgJGBmilLymrZfmmcZsFFNQCv3tN0M7sOepgAAA=="
+ },
+ "community/yoga-crowd": {
+  "w": 1024,
+  "h": 461,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAcAA4BaJbACdAEWPVNfrEAA9h/3ExfOsIU1TiGDB2B3vVpN66P1bBxX28mQHBexHvGgtQ0gpcRae7L5k7vJyJ/18BAAAAA="
+ },
+ "community/arogya-rangoli": {
+  "w": 1024,
+  "h": 770,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAwAA4BaJZgC7AYxZwNGhLeRaAD+7yjgu9/Ge7fPdQd/2VdQlEzma0RtUEYA04yeIuiyqC1/NL5DZluYmFdBETj02y8ffRbg8aqn+PRvZdlaesddp5WL8AA="
+ },
+ "community/palliative-talk": {
+  "w": 2000,
+  "h": 1133,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAkAA4BaJZwAAuN20sF7kAD+1OBf7RHF22HOb+qoEYizcI8sAkTEjH0CguyXJsjlYcsZh1TSKkB8CYkQIEAA"
+ },
+ "community/safety-rally": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   960,
+   1440,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwAgCdASoQAAwAA4BaJZgCdAYvhyBcoZ1wAADyn+Fct5Xp5elwowoJdqTPINuX3+IdcNIkfvDq/TTT+FPzGlEoqPCd4hBUXzI5EPrQNj1xCEK+8B3c+JSwkUkfLbBaXbqgZgkAAAA="
+ },
+ "life/independence-day": {
+  "w": 1152,
+  "h": 520,
+  "widths": [
+   480,
+   960,
+   1152
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAcAA4BaJYwCdAEe3aGlqd3AAPzZL+xdHhb+JsRHqZTBzOZ7KWVmaWXB7PsCPyv153dHe2TteIIDWUj1gAAA"
+ },
+ "life/sports-winners": {
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   480,
+   960,
+   1440,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAsAA4BaJZQAAt0FYDdAkpYAAP7yEvI38Njh3pA/qSmF0cDbs7seYIA6hPZ0mx14DMlQitKDgTF+cSJG32pxCO/NnqAV6c7qrlZqXhi7wQrAAAA="
+ },
+ "life/prize-giving": {
+  "w": 900,
+  "h": 1600,
+  "widths": [
+   480,
+   900
+  ],
+  "blur": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAAAQBQCdASoQABwAPu1iqU2ppaOiMAgBMB2JZgCdH8D2NUaBtQEE7gwGNopF5weorywAAP6QWEfreUDCkRFSe1QqiBQWmFV/cLKoqBlKEEhjjkeoQEzJOBSyWEs0t8pinoRsNon9pqqIAyyZUB8VBvoAF6gCA77gsp+7uOiZlVbL+r96IDunlRx7Hm7zkcti63bi7W/YoQ0FxDRk+lIq5h4D7jNfIXIHu9Ul9A9XARM0YiZ61hvSg7OEfe+IlTmsu2eFncdIW5dBusNM+L1H3L7oO7+p7KB//vW6xkjeAAA="
+ },
+ "life/sports-ground": {
+  "w": 1040,
+  "h": 524,
+  "widths": [
+   480,
+   960,
+   1040
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAgAA4BaJbACdH8AGA4zD9IAAP2cvWhU/WX+qT0w/xW5Vi1MnpXVm+O8Jt1Q8QaZ/gqmrGWGIrxelAgtvIkpG3g+9BZHqdR0AA=="
+ },
+ "life/teachers": {
+  "w": 1280,
+  "h": 576,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAcAA4BaJbACdAEegTotNAD5CBhsywISpcHa7miSf2UaUbB8hIwVuPUBArMHeXl4S2QGgzKH+/eyLorj+QAAAAA="
+ },
+ "life/teachers-day": {
+  "w": 1280,
+  "h": 960,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAwAA4BaJQBdgMXX3kEzfBfF6AD+yNUPwyq1HTa+XpJtGt8SV64tP4VP1zenMwulUNmtxJ0T5rfFFli6Q3ycofP8D2IolBJRd398Mcc28KhpQAA="
+ },
+ "life/freshers-maroon": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAsAA4BaJbAAAxfnT3UMAAD+95TeuM215AVEMyR3hlAX4EB7nHreXAtWoarSON0UVcR+rkcJ0Xe3SSifmAO0QdYsldsYAAA="
+ },
+ "life/freshers-black": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAsAA4BaJbAAAxamsATzK4mAAP713MdinDq6IIEys2SnfZw3TJGOwE5nUA/dGK5BC9XDr76B5SFGhYx/7ElX1unYOIAA"
+ },
+ "life/freshers-line": {
+  "w": 2000,
+  "h": 838,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABwAgCdASoQAAcAA4BaJYgCdH8AgnSue9/DDvMAAP5sjWL73DRAmqq/5QFeQ2kvPhphXdNIauHa7UPXbmprNNl+VgyH578dt+1jJitB2XRZ4GW2KGaUqLXQRxK5rUN4am2AAA=="
+ },
+ "life/freshers-costumes": {
+  "w": 2000,
+  "h": 1232,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwAgCdASoQAAoAA4BaJZgCdAD1eLOPz5KlAAD+m+/PDibvIkem5SYa+GiuPsi7ol1bhnsxuD8/fLqRWwpHwC0m1c/WS88fMnS2WGsGf7jpYF20bFK3XUSSWDEJBgw+CDi6qa3oiPvzxkhsEIg0oAAA"
+ },
+ "life/freshers-stage": {
+  "w": 2000,
+  "h": 1016,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAgAA4BaJZACdAD2N5YSJFiAAP63JwmSxjaOkgyMyicj2vslNEPOupfIblHe447SbojA47s0VdCLLu8v2Kn6BBgu8hYI6J7vpXrNQDsotWpKgAA="
+ },
+ "life/freshers-dance": {
+  "w": 2000,
+  "h": 1170,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoQAAkAA4BaJbACdAYrdWXKwmAA3lfvfX6DIuM0Qd5T/DD1u+SacbAYKeHaqeg7ZMN4+RIa3QUp5YWIcm0q5sbWG5j/OgVWxcbqswI5B9Sob31vIsoEAA=="
+ },
+ "life/freshers-duo": {
+  "w": 2000,
+  "h": 1215,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABQAgCdASoQAAoAA4BaJYwCdAEfcLsFcuhqPOAA/gtJlJXA/CYmzEauFAzAYlfHjHSxNOJmVWKwRf7BPwLfe7h4+4kmbPi2dxswy7ucqC3ZBwPcNJEHWgEtqZKjzJcXnnjwAA=="
+ },
+ "life/freshers-solo": {
+  "w": 2000,
+  "h": 1173,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAkAA4BaJQAAYpznHbqQAAD+yP242H0Kc+BMjnTxyK9lkNvNFiYokpvocjoQwEgusOIT15bd80Wtaqi0QbD52EOIEAAA"
+ },
+ "life/freshers-white": {
+  "w": 2000,
+  "h": 1220,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAoAA4BaJQBOgBjg3GYue9AA+GObZ8XkH1AmkTn4qzM4r5nq2E+tLwccDTueBpavYLApr6wy3K2JYYZhjCacvjFPeQ0v8I3cQGedhK0MwwAA"
+ },
+ "life/freshers-red-saree": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAsAA4BaJYgCdAD1axkNnQcQAP5ovYvb71VugPv2YdodNTeR7jjNaot63vbfphAbyQmYVZKiUaJgqYSqwiT1bAbOG4l9j+JaLwKVs9yAAA=="
+ },
+ "life/freshers-classical": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABQAgCdASoQAAsAA4BaJQBWECYjGJHe71s9NQAA3lvNze52PJD/VArE81QqK8QzF0FAfIb0t7m3WE4dEE5UP8Ac+MLT5ZivV8Oc/CnTFhODQp6QLDUAqtW8oBAlJAAA"
+ },
+ "life/freshers-doctor": {
+  "w": 2000,
+  "h": 1227,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAoAA4BaJQBOgCPvncscEzAA/ofovteQdHp4EJsPH0YmYGfKecOaebdZdG32Ie4rkcuR5vKFER7MTFZTn/LJkX/BiQAhCDX8AAAA"
+ },
+ "life/freshers-suits": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQAgCdASoQAAsAA4BaJbACdAD5i5CT9UXgAP6I+HKS3fhU4gtK2rPfAvnu4tqqKZYJlax1bIsEUy3zkT3DteCZ1bAHLw6m5Jo+/aeYVMhnFVtpX5DgboUwAwP8fo8XAbqyOroYAAA="
+ },
+ "life/freshers-performers": {
+  "w": 2000,
+  "h": 1064,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAkAA4BaJQBOgMW+5ZXm2GSAAPaoKQRCVgPkzCFis4JL2TZjDILcqeFJxAJSk29r0c2p7Ew+iT8nE8WAMaGAeTbxRAAA"
+ },
+ "life/freshers-friends": {
+  "w": 2000,
+  "h": 761,
+  "widths": [
+   480,
+   960,
+   1440,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAYAA4BaJQBOgCIKHt74lOAA/nXSbSEljMtxUhUVAHx4I0i0wlEUz+dpcMsl4TETEbVc9pJAAA=="
+ },
+ "placements/drive-speaker": {
+  "w": 1024,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoQAAwAA4BaJZACw7EKbG7faV4EAAD8yoIstUSFaSadfL2qORmrS02CUTNfhbo6FgaK5BcpjMSL9pp02tc81VgdGQTB2y7uABpswEf6F40QQAAA"
+ },
+ "placements/drive-questions": {
+  "w": 1024,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABQAgCdASoQAAwAA4BaJQBdgMXS7fKyPDpBmSAA/SqvcefKmrva/Rhs2hM8bW5gBHWDbtr+r6A8IxfxZHdkFXyRxJp2TCTvF/C9fAsUfuUCelRuMAAAAA=="
+ },
+ "placements/drive-class": {
+  "w": 1024,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoQAAwAA4BaJYwC7AEQA0FS98RoAADLTEdkcARBDAT6WIq498rcawk0o2TEJtMZwd0+d2Ry+qE1SM8oYvRsws9KwqcCvUeDx8U3I3mcPYqGlAAA"
+ },
+ "placements/fernandez-hospital": {
+  "w": 1200,
+  "h": 800,
+  "widths": [
+   480,
+   960,
+   1200
+  ],
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQAQCdASoQAAsAA4BaJZACdAEMyxz+2AD+8DtOQjQjl4/fQZaVPwLb2PhOPB8cAdXHitigraSTGC814x+ukDuEOIRDWwDXDZLv6R616EGoq+HWyNs3zQZI9lgvh5ZCrKidQ39ZAAA="
+ },
+ "placements/asian-heart-institute": {
+  "w": 420,
+  "h": 270,
+  "widths": [
+   420
+  ],
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoQAAoAA4BaJZgCdAC2Tk/SawAA/us2bYn6mMge/67M8qzr0qfU9OZkdIXQneqIQiupcm7jSqf4etaSweVJPFqw/i+SItj2dkXC6iWjAYJNqIkb0twKOAAA"
+ },
+ "people/ayina-saha": {
+  "w": 200,
+  "h": 238,
+  "widths": [
+   200
+  ],
+  "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAACwAwCdASoQABMAPu1iqU2ppaOiMAgBMB2JbAC7ABrbKY+aR9UIwAD301Oi0wcUzBUyVMHlVGjVGAydpo4xQ5DgC+NqVG+smWnKnFYIv/oHqcsPzrfZch5tjPTih8nS8qoXoKgOlrzA6OuSV6qNZ3zAreRh/ojzVWUJfbh0vcF2ieT9vh+QWoe/g3+zc1xLNX38AAAA"
+ },
+ "people/pawan-kalyan": {
+  "w": 615,
+  "h": 674,
+  "widths": [
+   480,
+   615
+  ],
+  "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoQABIAPu1iqU2ppaOiMAgBMB2JQBdgO4AbpOtdaFkelx5kEAD6A8PH46KqGHWUphvkJtn34eP33AbMM+cNjpVPAjHLSf6qZ3IsvoxYtaw+sOHmBS9bX94IFskMsaow8lcogRBjih4mzOxvKbk2+klOpolMTwW8AAA="
+ },
+ "people/sounsk-singh": {
+  "w": 413,
+  "h": 531,
+  "widths": [
+   413
+  ],
+  "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdMoMluIAM8AZmboqpN1jKUPoAAMjNv87QfKs1cFYMRQt1IRHdhlsOshwgTwENRJzhqm4jC7ntit8bS3DhPZXfbZpXuCBWN8KlMs/eOUP3SpbT5RMlx7Lbc/2mk+cQ7DKJkNJ+6fAOrflzOEqAvDAAAA=="
+ },
+ "people/founder": {
+  "w": 600,
+  "h": 800,
+  "widths": [
+   480,
+   600
+  ],
+  "blur": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JagC7ACLY4n+pcVDIurdyYAD9SZDYfP6woa+D68fznGDWWurSovE1c3gtCS+PNLvj8i7c1xIcc6xpiFoTthyYQZP7pP0QnQKJwbtG6xI664eTge8zEh0ZdlwGcrteAAA="
+ },
+ "people/secretary": {
+  "w": 853,
+  "h": 1280,
+  "widths": [
+   480,
+   853
+  ],
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdMoAvQBmb2FFUU23zlT6dbKAA/t7r0K+8b/0cUq0G3UtbvdI+o0MJCgwnG4z/QbQN/aeVHkLrVzU8xKbCRDiTzLMN48lFgdrGbFxbiLfO25NqOTroKXAIQbogHj/AiC9Hn+7vlT3opqQBNucPRJztizVT8bAAAA=="
+ },
+ "notices/dont-rag": {
+  "w": 1077,
+  "h": 627,
+  "widths": [
+   480,
+   960,
+   1077
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAQCdASoQAAkAA4BaJaACdADv05VgAP7rcNjvQy2M6sZhKOjKgulYYdYiHAcfKRJODzPspypHzHRFwdiaZBdaQDlAakQA"
+ },
+ "notices/no-to-ragging": {
+  "w": 1077,
+  "h": 627,
+  "widths": [
+   480,
+   960,
+   1077
+  ],
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAkAA4BaJbACdAD0S9N4UAD+7+LufmAzVlgWMd3NWwYP030K+paHf9g8wV3e0yG5atdJ71Mw+Td98wAAAA=="
+ },
+ "notices/hands-up": {
+  "w": 740,
+  "h": 677,
+  "widths": [
+   480,
+   740
+  ],
+  "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQAgCdASoQAA8AA4BaJbACdH8AFe+pMZGtHgAA/vcS/5ptFH6x41wjzpnApbCvzSpkDc6+Y2xxFxnubYh+O8gptsorR6RDKB7vECiZeOUT/ofAWzpk5AVDe0CBQNe5BssamI4ySMI+arLJzt0I4Ez4538ridqdgjfPeQAA"
+ },
+ "marks/inc": {
+  "w": 181,
+  "h": 180,
+  "widths": [
+   181
+  ],
+  "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABwAgCdASoQABAAA4BaJZgCdAYqN25pGKuhxLIAAP7ws5du54TLL204HMeX4qf3RAN8e0xT2bF5PFY5S2qo78YYtHxR/BU4eNsY/pbmnGN+p14InfBmEpdEbi/B+I4r5Yb26c0Px2SM1YmPUbWpq8X63By9v5bF6eF/tC5ObIYYBKEOz9FAAA=="
+ },
+ "marks/apnmc": {
+  "w": 171,
+  "h": 165,
+  "widths": [
+   171
+  ],
+  "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQAgCdASoQAA8AA4BaJbACdADxKgeOsreQAP73+/Q78Xgfrkum31OQS3nnJGfic4asvht+qAcSbpTMHMJsoerLgrX18LDauGpz7LVgq5mB43vF1VfTm1BKtdZ/BtU6k1QL1U//Lz1hQdveKvWO/U2RdU5AAA=="
+ },
+ "marks/ntruhs": {
+  "w": 204,
+  "h": 192,
+  "widths": [
+   204
+  ],
+  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwAwCdASoQAA8AA4BaJbACdH8EwZ7yqRF5l90wsZfxpDZAAP73Pp89+uuDNuDVKahzlq6MApxiaNWIx5S+ArPMA0Kd4mIrWv+TszTgK8PwmMr2GeyDlCqKbMbgN9iPs3Ktz0du+tSziwPXkAfSKO3uW7eTCQ/XJb5Ge82CFE9crn2jeiX82hGQAAA="
+ }
+}
